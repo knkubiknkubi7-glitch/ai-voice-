@@ -1,0 +1,22 @@
+# Core dependencies for AI Virtual Assistant
+
+# Speech Recognition
+SpeechRecognition==3.10.1
+PyAudio==0.2.14
+
+# Text-to-Speech
+pyttsx3==2.90
+
+# Additional useful libraries
+pywin32==306  # For Windows TTS engine
+
+# Optional: For advanced NLP (uncomment if needed)
+# nltk==3.8.1
+# spacy==3.7.2
+
+# Optional: For AI/ML features (uncomment if needed)
+# openai==1.10.0  # For GPT integration
+# transformers==4.37.0  # For Hugging Face models
+
+# Optional: For weather API (uncomment if needed)
+# requests==2.31.0
